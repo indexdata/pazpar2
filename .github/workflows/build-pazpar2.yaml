@@ -21,11 +21,11 @@ jobs:
       YAZ_ZTEST: ${{ github.workspace }}/yaz/ztest/yaz-ztest
     steps:
       - name: Check out pazpar2
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           submodules: recursive
       - name: Check out YAZ
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           repository: indexdata/yaz
           path: yaz
